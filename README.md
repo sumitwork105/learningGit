@@ -1,4 +1,4 @@
 # learningGit
 my first Git.
 <br>
-Author Sumit Kumar
+Author : Sumit Kumar
