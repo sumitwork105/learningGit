@@ -1,0 +1,2 @@
+# learningGit
+my first Git 
